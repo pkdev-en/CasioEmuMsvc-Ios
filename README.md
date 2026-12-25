@@ -1,5 +1,5 @@
 <div align="center">
-
+ 
 <img src="CasioEmuMsvc/icon.ico" width="96" alt="CasioEmuMsvc Logo"/>
 
 # CasioEmuMsvc
